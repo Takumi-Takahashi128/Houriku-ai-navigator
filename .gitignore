@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv_kansei/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (for submodule builds)
+node_modules/
+pnpm-lock.yaml
+
+# JMA raw / fragmented source files (only clean merged asset is committed)
+# .py scripts and READMEs inside rawdata/ are still tracked
+jma/*_rawdata
+
+# Generated outputs (reproducible — regenerate via pipeline)
+output/validation_report.json
+output/KANSEI_SUMMARY.txt
+
+# Downloaded GeoJSON cache (regenerated automatically by generate_weather_shield_map.py)
+output/.cache/
